@@ -5,3 +5,4 @@ If you are looking for general information about the Chroma series of SubGhz Tag
 # Index
 - [[Chroma Series Pin Connections|Chroma-Series-Pin-Connections]]
 - [[SN to MAC address mapping|Chroma-Serial-Numbers-and-MAC-address]]
+- [[Logic Analyzer Connections|Logic-Analyzer-Connections-for-Reverse-Engineering]]
