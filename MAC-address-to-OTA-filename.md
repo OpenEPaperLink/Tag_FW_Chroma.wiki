@@ -20,5 +20,5 @@ variation 1, etc.
 | :-: | - | - | - |-|
 | JA | BWR Chroma 29| 0x44 0x65 0x09 0x00 | chroma29 |0 - uc8154 EPD controller |
 | JC | BWR Chroma 42|  0x44 0x65 0x09 0x02 | chroma42 | 0 - Dual uc8154 EPD controllers |
-| JH | BWY Chroma 42| 0x44 0x65 0x29 0x07 | chroma42_1 | 1 - uc8176 EPD controller |
+| JH | BWY Chroma 42| 0x44 0x65 0x29 0x07 | chroma42_8176 | 1 - uc8176 EPD controller |
 | JM | BWY Chroma 74| 0x44 0x65 0x09 0x0c | chroma74 | 0 - uc8151 EPD controller |
