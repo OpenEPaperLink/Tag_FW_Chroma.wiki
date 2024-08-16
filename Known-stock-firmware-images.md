@@ -4,7 +4,7 @@
 | afdd702212989770d1224961bdce3846 | Chroma 29 | JA0xxxxxx<br>JA1xxxxxx ||
 | afdd702212989770d1224961bdce3846 | Chroma 21 | JG1xxxxxxx | Only example of same FW on<br>2 different models ???|
 | 3710105edd7965813d525a1acebb22eb | Chroma 42 | JC0xxxxxxx ||
-| cecb8889150b820c91dff3f2b6bbf59d | Chroma 42 | JH1xxxxxxx ||
+| cecb8889150b820c91dff3f2b6bbf59d | Chroma 42 | JH1xxxxxxx<br>and<br> JC1xxxxxxx||
 | 3a21ab46532829093c5c0fd65120652c | Chroma 74 | JL1xxxxxxx ||
 | 65579dbfdbeef102c3df1bdbee03c630 | Chroma 74 | JM1xxxxxxx ||
 | 860a7a499cc5979cdea179feb2061300 | Chroma 74 | JM1xxxxxxx ||
