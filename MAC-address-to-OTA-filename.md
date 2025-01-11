@@ -16,9 +16,11 @@ distinguish firmware variations.  The first version of the tag which
 OELP firmware is ported to is assigned variation 0, the second is assigned
 variation 1, etc.
 
-| Model | First 2 Letters<br>of TAG SN |  First 4 bytes<br>of MAC Adr | OTA filename | Variant |
-| - | :-: | - | - |-|
-| BWR Chroma 29|JA |  0x44 0x65 0x09 0x00 | chroma29 |0 - uc8154 EPD controller |
-| BWR Chroma 42|JC |  0x44 0x65 0x09 0x02 | chroma42 | 0 - Dual uc8154 EPD controllers |
-| BWY Chroma 42|JH |  0x44 0x65 0x29 0x07 | chroma42_8176 | 1 - uc8176 EPD controller |
-| BWY Chroma 74|JM |  0x44 0x65 0x09 0x0c | chroma74 | 0 - uc8151 EPD controller |
+| Model | SN format |  First 4 bytes<br>of MAC Adr | OTA filename | Variant |
+| - | - | - | - |-|
+| BWR Chroma 29|JAxxxxxxxxB |  0x44 0x67 0x09 0x00 | chroma29 |0 - uc8154 EPD controller |
+| BWR Chroma 29|JA1xxxxxxxC |  0x44 0x67 0x29 0x00 | chroma29_8151 |1 - uc8151d EPD controller |
+| BWR Chroma 42|JCxxxxxxxxB|  0x44 0x67 0x09 0x02 | chroma42 | 0 - Dual uc8154 EPD controllers |
+| BWY Chroma 42|JH1xxxxxxxB|  0x44 0x67 0x29 0x02 | chroma42_8176 | 1 - uc8176 EPD controller |
+| BWY Chroma 74|JMxxxxxxxxB |  0x44 0x67 0x09 0x0c | chroma74 | 0 - uc8151 EPD controller |
+
