@@ -6,5 +6,4 @@ If you are looking for general information about the Chroma series of SubGhz Tag
 - [[Chroma Series Pin Connections|Chroma-Series-Pin-Connections]]
 - [[SN to MAC address mapping|Chroma-Serial-Numbers-and-MAC-address]]
 - [[Logic Analyzer Connections|Logic-Analyzer-Connections-for-Reverse-Engineering]]
-- [[MAC address to OTA filename|MAC-address-to-OTA-filename]]
 - [[Known stock firmware images|Known-stock-firmware-images]]
