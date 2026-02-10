@@ -18,20 +18,24 @@ including if the display is BWR or BWY.
 | JC | BWR Chroma 42 |
 | JD | BWR Chroma 60 |
 | JG | BWY Chroma 21 |
+| MJ | Chroma 21 | CC1310 SOC |
+| LD | Chroma 21 | CC1310 SOC |
 | JH | BWY Chroma 42 |
 | JL | BWR Chroma 74 |
 | JM | BWY Chroma 74 |
 | KA | BW Aura 29 |
 | ME | Chroma 29 | CC1310 SOC |
-| MJ | Chroma 21 | CC1310 SOC |
 | MS | Chroma 74H+ | CC1310 SOC |
 
-The first digit appears it indicate if the TAG includes hardware support
-for disconnecting power from the EPD when it is not being used.
+Initally it was believed that the first digit indicated if the 
+TAG includes hardware support for disconnecting power from the EPD when it 
+is not being used.  
+
+This turns out **NOT** be true.
 
 | Digit | EPD power disconnect |
 |-|-|
-| 0 | No |
+| 0 | Maybe |
 | 1 | Yes |
 
 The next 7 digits are an unique per tag identifier.
@@ -70,3 +74,4 @@ variation 1, etc.
 | BWR Chroma 42|JCxxxxxxxxB|  0x44 0x67 0x09 0x02 | chroma42 | 0 - Dual uc8154 EPD controllers |
 | BWY Chroma 42|JH1xxxxxxxB|  0x44 0x67 0x29 0x02 | chroma42_8176 | 1 - uc8176 EPD controller |
 | BWY Chroma 74|JMxxxxxxxxB |  0x44 0x67 0x09 0x0c | chroma74 | 0 - uc8151 EPD controller |
+
