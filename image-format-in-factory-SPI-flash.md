@@ -1,3 +1,5 @@
+Image were discovered using the [Reverse Engineers' Hex Editor](https://github.com/solemnwarning/rehex)
+
 | Model | width | height | image hdr len | first image | slot every |
 | - | - | - | - | - | - |
 | Chroma21 | 104 | 212 | 0x10 | 0x3000 | 0x2000 |
