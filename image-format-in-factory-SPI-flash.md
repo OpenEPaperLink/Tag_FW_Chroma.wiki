@@ -1,0 +1,6 @@
+| Model | width | height | image hdr len | first image | slot every |
+| - | - | - | - | - | - |
+| Chroma21 | 104 | 212 | 0x10 | 0x3000 | 0x2000 |
+| Chroma29 | 128 | 2962 | 0x18 | 0x3000 | 0x3000 |
+| Chroma42 | 400 | 300 | 0x0f | 0x3000 | 0x8000 |
+| Chroma74H+ | 800 | 480 | ? | ? | ? 
