@@ -1,4 +1,4 @@
-| Tag | SN | LUT table version | LUT label}
+| Tag | SN | LUT table version | LUT label|
 | - | -| :-: | - |
 | BWY Chroma21  | JG10014896 | 4.2 | D18Y00010WY005_UC8154 21E4 |
 | BWR Chroma29  | JA00029884 | 3.2 | v3EPD T14C22.4 UC 29E4 |
