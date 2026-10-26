@@ -26,6 +26,7 @@ including if the display is BWR or BWY.
 | KA | BW Aura 29 |
 | ME | Chroma 29 | CC1310 SOC |
 | MS | Chroma 74H+ | CC1310 SOC |
+| SR | BWY Chroma Aeon 75 |CC1310 SOC |
 
 Initally it was believed that the first digit indicated if the 
 TAG includes hardware support for disconnecting power from the EPD when it 
