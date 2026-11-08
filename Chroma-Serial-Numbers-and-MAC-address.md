@@ -18,6 +18,7 @@ including if the display is BWR or BWY.
 | JC | BWR Chroma 42 |
 | JD | BWR Chroma 60 |
 | JG | BWY Chroma 21 |
+| JJ | BWY Chroma 60 | Same CC1110 FW & UC8159 waveform as JD|
 | MJ | Chroma 21 | CC1310 SOC |
 | LD | Chroma 21 | CC1310 SOC |
 | JH | BWY Chroma 42 |
@@ -70,9 +71,12 @@ variation 1, etc.
 
 | Model | SN format |  First 4 bytes<br>of MAC Adr | OTA filename | Variant |
 | - | - | - | - |-|
+| BWY Chroma 21|JGxxxxxxxxB |  0x44 0x67 0x09 0x06 | chroma21 | 0 - uc8154 EPD controller |
 | BWR Chroma 29|JAxxxxxxxxB |  0x44 0x67 0x09 0x00 | chroma29 |0 - uc8154 EPD controller |
 | BWR Chroma 29|JA1xxxxxxxC |  0x44 0x67 0x29 0x00 | chroma29_8151 |1 - uc8151d EPD controller |
 | BWR Chroma 42|JCxxxxxxxxB|  0x44 0x67 0x09 0x02 | chroma42 | 0 - Dual uc8154 EPD controllers |
 | BWY Chroma 42|JH1xxxxxxxB|  0x44 0x67 0x29 0x02 | chroma42_8176 | 1 - uc8176 EPD controller |
+| BWR Chroma 60|JDxxxxxxxxB |  0x44 0x67 0x09 0x03 | chroma60 | 0 - uc8159 EPD controller |
+| BWY Chroma 60|JJxxxxxxxxB |  0x44 0x67 0x09 0x09 | chroma60 | 0 - uc8159 EPD controller |
 | BWY Chroma 74|JMxxxxxxxxB |  0x44 0x67 0x09 0x0c | chroma74 | 0 - uc8151 EPD controller |
 
