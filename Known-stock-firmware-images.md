@@ -9,5 +9,6 @@
 | 3a21ab46532829093c5c0fd65120652c | Chroma 74 | JL1xxxxxxx ||
 | 65579dbfdbeef102c3df1bdbee03c630 | Chroma 74 | JM1xxxxxxx ||
 | 860a7a499cc5979cdea179feb2061300 | Chroma 74 | JM1xxxxxxx ||
+| 20bc7fe83ae0b91bac4d4e089404d6a8 | Chroma 74 | JM1xxxxxxxB | BWY, "B" serial (old-style activation); OTA model 0x26 like JL |
 | a1fd5a04eec3bac70f02d6b04236df0d | Chroma 74 | JL1xxxxxxx ||
 | f485d642dd43acae90001109858b519a | Aura 29| KA0xxxxxxx||
