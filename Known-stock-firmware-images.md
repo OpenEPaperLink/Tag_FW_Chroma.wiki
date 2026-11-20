@@ -9,6 +9,6 @@
 | 3a21ab46532829093c5c0fd65120652c | Chroma 74 | JL1xxxxxxxB | 640 × 384 BWR. OTA model byte `0x26` |
 | 65579dbfdbeef102c3df1bdbee03c630 | Chroma 74 | JM1xxxxxxxC | 640 × 384 BWY. OTA model byte `0x2D`. New-style ("C") activation |
 | 20bc7fe83ae0b91bac4d4e089404d6a8 | Chroma 74 | JM1xxxxxxxB | 640 × 384 BWY. OTA model byte `0x26`, the same OTA check as the JL1 image. Old-style ("B") activation |
-| 860a7a499cc5979cdea179feb2061300 | Chroma 74 | JM1xxxxxxx ||
+| 860a7a499cc5979cdea179feb2061300 | Chroma 74 | JM1xxxxxxxB ||
 | a1fd5a04eec3bac70f02d6b04236df0d | Chroma 74 | JL1xxxxxxx ||
 | f485d642dd43acae90001109858b519a | Aura 29| KA0xxxxxxx||
